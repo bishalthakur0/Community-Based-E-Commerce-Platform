@@ -1,0 +1,12 @@
+{
+  "name": "community-based-e-commerce-platform",
+  "version": "1.0.0",
+  "description": "To build a scalable, full-stack community-driven e-commerce platform where customers from small towns can discover and purchase products from local sellers. The platform supports three roles: Customers, Sellers, and Admins with distinct feature sets.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
